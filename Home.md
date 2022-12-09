@@ -7,4 +7,13 @@
 
 
 
-# Introduction
+# Intro
+Pong - By Tommy Trinh and Vince Crump
+
+This project takes the simple game of Pong and is simulated through Verilog. This project implements Verilog as its code and uses the key buttons on the ALTERA DE2-115 FPGA board to move up and down for both players.
+
+# Problem Description
+
+
+
+## 
