@@ -30,6 +30,8 @@ YouTube Video: https://www.youtube.com/shorts/zBDawZJIaZo
 
 # Citations and Sources
 Home picture of pong: https://www.imaginarycloud.com/blog/pong-design-perfection/
+
 Assistance from Deniz Misirlioglu and Jose Salinas in creating a vga adapter
+
 https://github.com/regishsu/fpga/blob/main/source/top_pong.sv
 
