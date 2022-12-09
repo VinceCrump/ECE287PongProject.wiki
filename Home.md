@@ -23,8 +23,7 @@ This project takes the simple game of Pong and is simulated through Verilog. Thi
 
 
 
-
-
+# Conclusion
 
 
 
