@@ -33,5 +33,8 @@ Home picture of pong: https://www.imaginarycloud.com/blog/pong-design-perfection
 
 Assistance from Deniz Misirlioglu and Jose Salinas in creating a vga adapter
 
-https://github.com/regishsu/fpga/blob/main/source/top_pong.sv
+Draw paddles, update paddles, delete paddles - https://github.com/regishsu/fpga/blob/main/source/top_pong.sv
+ 
+* code is modified
+
 
