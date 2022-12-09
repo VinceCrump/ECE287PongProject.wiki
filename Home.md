@@ -21,6 +21,7 @@ This project takes the simple game of Pong and is simulated through Verilog. Thi
 
 
 # Video
+YouTube Video: https://www.youtube.com/shorts/zBDawZJIaZo
 
 
 # Conclusion
