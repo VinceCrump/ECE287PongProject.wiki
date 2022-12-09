@@ -17,16 +17,17 @@ For this project, we were assigned to create any program or game for our project
 
 ## pongFinal.v
 
+## pongFinal
 
-
-# Video
-YouTube Video: https://www.youtube.com/shorts/zBDawZJIaZo
 
 
 # Conclusion
 
 
 
+
+# Video
+YouTube Video: https://www.youtube.com/shorts/zBDawZJIaZo
 
 # Citations and Sources
 Home picture of pong: https://www.imaginarycloud.com/blog/pong-design-perfection/
