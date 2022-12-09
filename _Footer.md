@@ -1,1 +1,0 @@
-![](https://www.imaginarycloud.com/blog/content/images/2019/02/Pong.jpg)
