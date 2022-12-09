@@ -17,3 +17,17 @@ This project takes the simple game of Pong and is simulated through Verilog. Thi
 
 
 ## 
+
+
+
+
+
+
+
+
+
+
+
+
+# Citations and Sources
+Home picture of pong: https://www.imaginarycloud.com/blog/pong-design-perfection/
