@@ -23,7 +23,14 @@ This file is our top module which consists of our program. At the start of the p
 
 # Conclusion
 Including time spent inside and outside of the lab, our project took about 40 hours to complete. Inside the lab we would constantly compile and test our code to see if it would output the correct results. 
-One of the most difficult parts about this project was setting up the VGA implementation. Without this, our program would have no display results.
+One of the most difficult parts about this project was setting up the VGA implementation. Without this, our program couldn't run properly and have no proper display to our monitor. We spent 
+In summary, this project maps controls to the ALTERA DE2-115 key buttons. The controls are implemented as: 
+*Key 0 = Player 1's down key
+*Key 1 = Player 1's up key
+*Key 2 = Player 2's up key
+*Key 3 = Player 2's down key.
+In order to win, one player must score four points against their opponent and when accomplished, the screen turns red.
+
 
 
 
