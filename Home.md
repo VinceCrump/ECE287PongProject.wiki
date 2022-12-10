@@ -11,7 +11,7 @@ Pong - By Tommy Trinh and Vince Crump
 This project takes the simple game of Pong and is simulated through Verilog. This project implements Verilog as its code and uses the key buttons on the ALTERA DE2-115 FPGA board to move up and down for both players. To operate the controls, Player 1 must use Key 0 to move down and Key 1 to move up. Player 2 must use Key 2 to move up and Key 3 to move down. In order to win this game, one player must reach 4 points in order to win. The scores of each player are displayed on the FPGA and once a player wins, the screen turns red. In order to repeat this program, one must flip the reset switch and continue on with the new game.
 
 # Problem Description
-For this project, we were assigned to create any program or game for our project. We decided to settle on one of the first computer games ever created which was Pong. 
+For this project, we were assigned to create any program or game for our project. We decided to settle on one of the first computer games ever created called Pong. The way our project was desig
 
 
 
@@ -22,9 +22,8 @@ This file is our top module which consists of our program. At the start of the p
 
 
 # Conclusion
-Including time spent inside and outside of the lab, our project took about 40 hours to complete. Inside the lab we would constantly compile and test our code to see if it would output the correct results. 
-One of the most difficult parts about this project was setting up the VGA implementation. Without this, our program couldn't run properly and have no proper display to our monitor. We spent 
-In summary, this project maps controls to the ALTERA DE2-115 key buttons. The controls are implemented as: 
+Including time spent inside and outside of the lab, our project took around 40 hours to complete. Inside the lab we would compile and test our code to see if it would output the correct results. Two of the most difficult problems about this project included the setup of clock to run with our program and the implementation of VGA to display our project. Our program compiled 
+In summary, this project recreates the well known game Pong and maps controls to the ALTERA DE2-115 key buttons. The controls are implemented as: 
 * Key 0 = Player 1's down key
 * Key 1 = Player 1's up key
 * Key 2 = Player 2's up key
