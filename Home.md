@@ -16,13 +16,13 @@ For this project, we were assigned to create any program or game for our project
 
 
 ## pongFinal.v
+This file is our top-level module which consists of our program. At the start of the program, it begins drawing the border of the VGA.
 
-## pongFinal
 
 
 
 # Conclusion
-
+This project took us around 40 hours to complete
 
 
 
