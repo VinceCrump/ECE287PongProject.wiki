@@ -22,8 +22,7 @@ This file is our top module which consists of our program. At the start of the p
 
 
 # Conclusion
-Including time spent inside and outside of the lab, our project took around 40 hours to complete. Inside the lab we would compile and test our code to see if it would output the correct results. Two of the most difficult problems about this project included the setup of clock to run with our program and the implementation of VGA to display our project. At first, the program compiled fine but when it came to displaying Pong, there were no results so we discovered there was an issue with our VGA implementation. 
-In summary, this project recreates the well known game Pong and maps controls to the ALTERA DE2-115 key buttons. The controls are implemented as: 
+Including time spent inside and outside of the lab, our project took around 40 hours to complete. Inside the lab we would compile and test our code to see if it would output the correct results. Two of the most difficult problems about this project included the setup of clock to run with our program and the implementation of VGA to display our project. At first, the program compiled fine but when it came to displaying Pong, there were no results so we discovered there was an issue with our VGA implementation. The main issue was that it was not ticking correctly to show up and the VGA was difficult to implement for the boundaries in which our program created. After solving this, our program finally displayed and resulted in a working Pong program. If any issues occur in this program, the reset switch will fix it. In summary, this project recreates the well known game Pong and maps controls to the ALTERA DE2-115 key buttons. The controls are implemented as: 
 * Key 0 = Player 1's down key
 * Key 1 = Player 1's up key
 * Key 2 = Player 2's up key
