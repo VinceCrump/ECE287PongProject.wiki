@@ -15,14 +15,15 @@ For this project, we were assigned to create any program or game for our project
 
 
 
-## pongFinal.v
-This file is our top module which consists of our program. At the start of the program, it begins drawing the border of the VGA.
+## pongFinal
+This file is our top module which consists of our program. At the start of the program, it initializes the characteristics of the game including background color, ball x and ball y, the borders, and etc. It includes a finite state machine and to call clock to display the frames. The main functions included in our final state machine is the creation of the background color, paddle counters, scores and placements of paddles. Finally, to display to the screen, it uses clk to output frames as part of the VGA.
 
 
 
 
 # Conclusion
 Including time spent inside and outside of the lab, our project took about 40 hours to complete. Inside the lab we would constantly compile and test our code to see if it would output the correct results. 
+One of the most difficult parts about this project was setting up the VGA implementation. Without this, our program would have no display results.
 
 
 
