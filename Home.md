@@ -28,7 +28,7 @@ Including time spent inside and outside of the lab, our project took around 40 h
 * Key 2 = Player 2's up key
 * Key 3 = Player 2's down key.
 
-In order to win, one player must score four points against their opponent and when accomplished, the screen turns red.
+In order to win, one player must score four points against their opponent and when accomplished, the screen turns red resulting in victory.
 
 
 
