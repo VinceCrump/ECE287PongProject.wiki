@@ -29,6 +29,7 @@ In summary, this project maps controls to the ALTERA DE2-115 key buttons. The co
 * Key 1 = Player 1's up key
 * Key 2 = Player 2's up key
 * Key 3 = Player 2's down key.
+
 In order to win, one player must score four points against their opponent and when accomplished, the screen turns red.
 
 
